@@ -1,0 +1,159 @@
+[
+  {
+    "id": "4d2cdf96-85c4-4e9b-8121-a5d4bd65f5ad",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "CONCLUDED",
+    "createdAt": "2025-10-26T22:52:09.131670211Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:52:09.131671591Z"
+        }
+      ],
+      "stateMachineId": "d62465f8-d3e8-4bb7-b5c5-7b3a6865d9dd",
+      "stateMachineName": "category-food-state-machine",
+      "stateMachineOwner": "food"
+    },
+    "category": "FOOD",
+    "firstStatus": false,
+    "metadata": {
+      "ORDER_HANDSHAKE_CODE_SUCCESSFUL": true,
+      "DELIVERY_CONFIRMATION_VERSION": "V1",
+      "triggerEvent": {
+        "id": "d849d25f-0b90-4257-b0dc-b345cdf6b681",
+        "value": "CONCLUDED",
+        "previousStatus": "DISPATCHED"
+      }
+    },
+    "source": "delivery-confirmation-3p"
+  },
+  {
+    "id": "86efaa4d-57dd-4edd-a249-cfd965f182d9",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "DISPATCHED",
+    "createdAt": "2025-10-26T22:51:44.269557862Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:51:44.269558772Z"
+        }
+      ],
+      "stateMachineId": "d62465f8-d3e8-4bb7-b5c5-7b3a6865d9dd",
+      "stateMachineName": "category-food-state-machine",
+      "stateMachineOwner": "food"
+    },
+    "category": "FOOD",
+    "firstStatus": false,
+    "metadata": {
+      "delivery_date": 1761521397724,
+      "minimumTtl": 1761550797724,
+      "additional_info": {
+        "ORIGIN": "ORDER_API",
+        "ownerName": "ifood",
+        "CLIENT_ID": "ifood:partner_app_integration",
+        "appName": "partner_app_integration"
+      },
+      "client_type": "c1d825c0-5b4b-4fda-86eb-ad2a853f3877",
+      "triggerEvent": {
+        "previousStatus": "CONFIRMED",
+        "value": "DISPATCHED",
+        "id": "f4f14786-7bd5-40be-b0f2-58060a40626d"
+      }
+    },
+    "source": "connection-order-events-gateway-producer"
+  },
+  {
+    "id": "8a3b02e6-8210-4816-91de-f4f3290ca5e3",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "CONFIRMED",
+    "createdAt": "2025-10-26T22:36:33.431953968Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:33.431956228Z"
+        }
+      ],
+      "stateMachineId": "d62465f8-d3e8-4bb7-b5c5-7b3a6865d9dd",
+      "stateMachineName": "category-food-state-machine",
+      "stateMachineOwner": "food"
+    },
+    "category": "FOOD",
+    "firstStatus": false,
+    "metadata": {
+      "delivery_date": 1761521397724,
+      "minimumTtl": 1761550797724,
+      "additional_info": {
+        "ORIGIN": "ORDER_API",
+        "ownerName": "ifood",
+        "CLIENT_ID": "ifood:iconnect_v3_homologation",
+        "appName": "iconnect_v3_homologation"
+      },
+      "client_type": "c1d825c0-5b4b-4fda-86eb-ad2a853f3877",
+      "triggerEvent": {
+        "id": "b2211f4a-3863-48fc-9368-848e01fff7c3",
+        "value": "CONFIRMED",
+        "previousStatus": "PLACED"
+      }
+    },
+    "source": "connection-order-events-gateway-producer"
+  },
+  {
+    "id": "f64d8bb4-219a-4e65-9801-db5192a6d806",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "PLACED",
+    "createdAt": "2025-10-26T22:36:20.469552223Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:20.469553293Z"
+        }
+      ],
+      "stateMachineId": "d62465f8-d3e8-4bb7-b5c5-7b3a6865d9dd",
+      "stateMachineName": "category-food-state-machine",
+      "stateMachineOwner": "food"
+    },
+    "category": "FOOD",
+    "firstStatus": false,
+    "metadata": {
+      "invoiceId": "5b898f5d-9bfb-4e93-a0cb-0fdd5ef952e5",
+      "triggerEvent": {
+        "previousStatus": "CREATED",
+        "value": "PAYMENT_APPROVED",
+        "id": "2a08be49-6211-4555-ab9f-266305fa0db5"
+      }
+    },
+    "source": "oms-payment-integrator"
+  },
+  {
+    "id": "9078daef-d4f7-4796-a96a-1b7146c7f1bc",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "CREATED",
+    "createdAt": "2025-10-26T22:34:57.841763791Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:34:57.862928941Z"
+        }
+      ],
+      "stateMachineId": "d62465f8-d3e8-4bb7-b5c5-7b3a6865d9dd",
+      "stateMachineName": "category-food-state-machine",
+      "stateMachineOwner": "food"
+    },
+    "category": "FOOD",
+    "firstStatus": true,
+    "metadata": {
+      "isInitialStatus": true
+    },
+    "source": "state-machine"
+  }
+]

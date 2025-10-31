@@ -1,0 +1,50 @@
+include:
+  - project: ifood/pipelines/gitlab-pipelines
+    ref: ifood-backend-2-stable
+    file: pipelines/ifood-backend/main.yml
+
+variables:
+  SERVICE_NAME: order-details-explorer-api
+  KUBERNETES_NAMESPACE: order-v4-toolbox
+  KUBERNETES_CLUSTER_SANDBOX: cluster-02.k8s.local-comm-sandbox.dc-ifood.com
+  KUBERNETES_CLUSTER_PRODUCTION: cluster-02.k8s.local-comm-production.dc-ifood.com
+  CANARY_DEPLOY_ON_BRANCH_ENABLED: 'false'
+  #  DESTINATION_CHANNELS: '#squad-order-core-deploy'
+  ROLLOUT_ENABLED: "true"
+
+.production:
+  variables:
+    DATADOG_DEFAULT_MONITOR: "false"
+    #    DATADOG_MONITOR_DIR: "resources/monitors"
+    DATADOG_DASHBOARD_DIR: "resources/dashboards"
+#    DATADOG_MONITOR_CUSTOM_NOTIFICATION: "#squad-order-core-alerts"
+
+.sandbox:
+  variables:
+    #    DATADOG_DEFAULT_MONITOR: "false"
+    #    DATADOG_MONITOR_DIR: "resources/monitors"
+    DATADOG_DASHBOARD_DIR: "resources/dashboards"
+#    DATADOG_MONITOR_CUSTOM_NOTIFICATION: "#squad-order-core-alerts-sandbox"
+
+unit-tests:
+  stage: test
+  image: maven:3.9-amazoncorretto-25
+  services:
+    - name: docker:dind
+      command: [ "--tls=false" ]
+  variables:
+    DOCKER_HOST: "tcp://docker:2375"
+    DOCKER_TLS_CERTDIR: ""
+    DOCKER_DRIVER: overlay2
+  script:
+    - mvn -Dmaven.repo.local=$BUILD_CACHE_PATH $MAVEN_CLI_OPTS verify
+  artifacts:
+    paths:
+      - "target"
+  cache:
+    paths:
+      - $BUILD_CACHE_PATH
+
+build_image:
+  needs:
+    - job: unit-tests

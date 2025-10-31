@@ -1,0 +1,455 @@
+{
+  "id": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+  "shortCode": "7786",
+  "test": false,
+  "createdAt": "2025-10-26T22:34:57.724739366Z",
+  "category": "FOOD",
+  "salesChannel": {
+    "name": "IFOOD"
+  },
+  "merchant": {
+    "id": "c9621409-1611-45fd-b047-5b464ea18c71",
+    "name": "Lá Casa de Açai e Sorveteria",
+    "type": "RESTAURANT",
+    "locale": "pt_BR",
+    "timezone": "Etc/GMT+3",
+    "address": {
+      "address": "Rua Baltasar Abadal",
+      "city": "SAO PAULO",
+      "country": "BR",
+      "district": "Vila Santista",
+      "latitude": -23.493398,
+      "longitude": -46.670053,
+      "state": "SP",
+      "streetNumber": "24",
+      "zipCode": "2560150"
+    },
+    "mcc": "1711"
+  },
+  "customer": {
+    "id": "a1ad5bb7-0070-4644-b187-0beb97deaee6",
+    "name": "****************",
+    "segmentation": "11",
+    "email": "***************************"
+  },
+  "bag": {
+    "items": [
+      {
+        "catalogItemId": "809a3f5c-4dc0-466b-9396-98f00ff78175",
+        "uniqueId": "a248d8d4-61d9-45ba-8cba-b88cfb385c6f",
+        "quantity": 1,
+        "name": "Monte seu açai 700 ml",
+        "type": "DEFAULT",
+        "description": "Monte seu delicioso açai de sua maneira diferente e divertida, que venha atende seu gosto por isso abuse da sua criatividade com vontade de comer,( podendo ter 3 acompanhamentos e 1 cobertura).",
+        "logoUrl": "c9621409-1611-45fd-b047-5b464ea18c71/202004200111_dKnS_c.jpg",
+        "note": "Não enviar descartáveis para este pedido",
+        "promotionalTags": [
+          "TAG::MOEDASMISSAOSORVETE",
+          "TAG::MAIS_VENDIDOS_V0"
+        ],
+        "characteristics": [
+          {
+            "type": "PORTION_SIZE",
+            "tags": [
+              "NOT_APPLICABLE"
+            ]
+          }
+        ],
+        "sellingUnitMode": "UNIT",
+        "weight": {
+          "unit": "GRAMS",
+          "value": 0
+        },
+        "prices": {
+          "unitValue": {
+            "value": 2690,
+            "currency": "BRL"
+          },
+          "unitValueMinusDiscounts": {
+            "value": 2690,
+            "currency": "BRL"
+          },
+          "grossValue": {
+            "value": 2690,
+            "currency": "BRL"
+          },
+          "netValue": {
+            "value": 2690,
+            "currency": "BRL"
+          }
+        },
+        "options": [
+          {
+            "catalogOptionId": "6264738e-8276-44d5-99c7-67b90f4fc6ff",
+            "name": "Sucrilhos",
+            "optionGroupName": "Monte seu açai",
+            "type": "DEFAULT",
+            "quantity": 1,
+            "prices": {
+              "unitValue": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "extraCharge": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "unitValuePlusExtraCharge": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "grossValue": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "netValue": {
+                "value": 0,
+                "currency": "BRL"
+              }
+            },
+            "experimentations": {
+              "v3.externalId": "6264738e-8276-44d5-99c7-67b90f4fc6ff",
+              "v3.index": "2"
+            },
+            "uniqueId": "1a986b0e-d717-406c-b721-916a96dcc771"
+          },
+          {
+            "catalogOptionId": "d7be1b6f-8fb4-4896-bea1-74678df2a039",
+            "name": "Leite Ninho",
+            "optionGroupName": "Monte seu açai",
+            "type": "DEFAULT",
+            "quantity": 1,
+            "prices": {
+              "unitValue": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "extraCharge": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "unitValuePlusExtraCharge": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "grossValue": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "netValue": {
+                "value": 0,
+                "currency": "BRL"
+              }
+            },
+            "experimentations": {
+              "v3.externalId": "d7be1b6f-8fb4-4896-bea1-74678df2a039",
+              "v3.index": "3"
+            },
+            "uniqueId": "f2deabc7-ea7e-4273-8c64-c693e82db48d"
+          },
+          {
+            "catalogOptionId": "14184627-891e-49aa-8dab-c777621ea837",
+            "name": "Raspa de chocolate branco com Oreo",
+            "optionGroupName": "Monte seu açai",
+            "type": "DEFAULT",
+            "quantity": 1,
+            "prices": {
+              "unitValue": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "extraCharge": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "unitValuePlusExtraCharge": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "grossValue": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "netValue": {
+                "value": 0,
+                "currency": "BRL"
+              }
+            },
+            "experimentations": {
+              "v3.externalId": "14184627-891e-49aa-8dab-c777621ea837",
+              "v3.index": "4"
+            },
+            "uniqueId": "357d7f1e-d140-495a-b33b-a43ac5220fee"
+          },
+          {
+            "catalogOptionId": "228c2ea8-101d-4191-8957-82bd0d269d83",
+            "name": "Cobertura de chocolate",
+            "optionGroupName": "Monte seu açai",
+            "type": "DEFAULT",
+            "quantity": 1,
+            "prices": {
+              "unitValue": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "extraCharge": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "unitValuePlusExtraCharge": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "grossValue": {
+                "value": 0,
+                "currency": "BRL"
+              },
+              "netValue": {
+                "value": 0,
+                "currency": "BRL"
+              }
+            },
+            "experimentations": {
+              "v3.externalId": "228c2ea8-101d-4191-8957-82bd0d269d83",
+              "v3.index": "5"
+            },
+            "uniqueId": "898704f8-c776-412d-bda0-708ea8c37b62"
+          }
+        ],
+        "experimentations": {
+          "v3.index": "1",
+          "v3.availableUnits": "UNIT",
+          "v3.externalId": "809a3f5c-4dc0-466b-9396-98f00ff78175"
+        }
+      }
+    ],
+    "prices": {
+      "grossValue": {
+        "value": 2690,
+        "currency": "BRL"
+      },
+      "discount": {
+        "value": 0,
+        "currency": "BRL"
+      },
+      "netValue": {
+        "value": 2690,
+        "currency": "BRL"
+      }
+    }
+  },
+  "deliveryOperation": {
+    "informationProvider": {
+      "name": "DELIVERY_OFFER"
+    },
+    "type": "DELIVERY",
+    "deliveryParameters": {
+      "logisticProvider": "MERCHANT",
+      "deliveryProduct": "SELF_DELIVERY_PARTIAL_AREA",
+      "code": "DEFAULT",
+      "schedulingType": "IMMEDIATE"
+    },
+    "deliveryOffer": {
+      "deliveryAreaId": "4c5b3bc9-e3ab-4492-b8fd-12777a1c34d1"
+    },
+    "times": {
+      "inSeconds": {
+        "preparation": 840,
+        "takeout": 900,
+        "delivery": 3300
+      },
+      "windows": {
+        "preparation": {
+          "from": "2025-10-26T22:34:57.724702754Z",
+          "to": "2025-10-26T22:48:57.724702754Z"
+        },
+        "delivery": {
+          "from": "2025-10-26T23:29:57.724702754Z",
+          "to": "2025-10-26T23:39:57.724702754Z"
+        }
+      }
+    },
+    "prices": {
+      "grossValue": {
+        "value": 0,
+        "currency": "BRL"
+      },
+      "discount": {
+        "value": 0,
+        "currency": "BRL"
+      },
+      "netValue": {
+        "value": 0,
+        "currency": "BRL"
+      }
+    },
+    "origin": {
+      "address": "Rua Baltasar Abadal",
+      "streetNumber": "24",
+      "district": "Vila Santista",
+      "city": "SAO PAULO",
+      "state": "SP",
+      "country": "BR",
+      "zipCode": "2560150",
+      "latitude": -23.493398,
+      "longitude": -46.670053
+    },
+    "destination": {
+      "id": "c9026b19-c2e6-4254-af08-30226078f698",
+      "address": "*****************",
+      "streetNumber": "***",
+      "complement": "******",
+      "district": "Vila Santa Maria",
+      "city": "São Paulo",
+      "state": "SP",
+      "country": "BR",
+      "zipCode": "********",
+      "latitude": -23.492,
+      "longitude": -46.675,
+      "location": {
+        "type": "CUSTOMER"
+      }
+    },
+    "distances": [
+      {
+        "type": "isohash",
+        "value": 1000,
+        "unit": "meters"
+      },
+      {
+        "type": "geodesic",
+        "value": 580,
+        "unit": "meters"
+      }
+    ]
+  },
+  "payment": {
+    "invoiceId": "5b898f5d-9bfb-4e93-a0cb-0fdd5ef952e5",
+    "methods": [
+      {
+        "id": "75354fd8-e916-41db-9286-93be2232efe2",
+        "name": "PIX",
+        "inPerson": false,
+        "liability": "IFOOD",
+        "amount": {
+          "value": 2789,
+          "currency": "BRL"
+        },
+        "uniqueId": "59367126-4329-48ac-9512-07bedd689b7f",
+        "expiresAt": "2025-10-26T22:42:27.705920956Z",
+        "experimentations": {
+          "v3.transactionId": "59367126-4329-48ac-9512-07bedd689b7f",
+          "v3.id": "75354fd8-e916-41db-9286-93be2232efe2",
+          "v3.ttl": "2025-10-26T22:42:27.705920956Z",
+          "v3.async": "true",
+          "v3.type": "ONLINE"
+        }
+      }
+    ],
+    "totalValue": {
+      "value": 2789,
+      "currency": "BRL"
+    },
+    "async": true
+  },
+  "benefit": {
+    "totalValue": {
+      "value": 0,
+      "currency": "BRL"
+    }
+  },
+  "fees": [
+    {
+      "audience": "customer",
+      "prices": {
+        "grossValue": {
+          "value": 99,
+          "currency": "BRL"
+        },
+        "discount": {
+          "value": 0,
+          "currency": "BRL"
+        },
+        "netValue": {
+          "value": 99,
+          "currency": "BRL"
+        }
+      },
+      "values": [
+        {
+          "id": "8161c965-6f81-49f8-93a8-e67340ef1ebe",
+          "amount": {
+            "value": 99,
+            "currency": "BRL"
+          },
+          "uniqueId": "9e106c38-c1a0-4ecc-a6f2-a39d73c80fcc",
+          "type": "SERVICE_FEE_099_ALL_ORDERS_SP",
+          "liabilities": [
+            {
+              "name": "IFOOD",
+              "amount": {
+                "value": 99,
+                "currency": "BRL"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "build": "321008103",
+    "name": "iFood",
+    "version": "10.81.0",
+    "deviceId": "992d8f67-7b35-3d09-97fd-d7bfe1573ccd",
+    "sessionId": "cd5f1ec0-9ba7-4056-9d89-e2f4e5b8f109",
+    "platform": "ANDROID",
+    "createdBy": "marketplace-checkout",
+    "acquisitionChannel": {},
+    "cartId": "deddf227-d071-413a-a126-249b5b3a9238"
+  },
+  "governance": {
+    "serviceStamps": [
+      {
+        "service": "marketplace-checkout-v2",
+        "platformPath": "MAIN",
+        "processedAt": "2025-10-26T22:34:57.724741036Z"
+      },
+      {
+        "service": "order-router-api",
+        "platformPath": "[service: marketplace-checkout, entity: app]",
+        "processedAt": "2025-10-26T22:34:57.727600902Z"
+      },
+      {
+        "service": "order-router",
+        "platformPath": "us-east-1",
+        "processedAt": "2025-10-26T22:34:57.775761633Z"
+      },
+      {
+        "service": "order-v4-enrichment",
+        "platformPath": "enrichment-api",
+        "processedAt": "2025-10-26T22:34:57.860020359Z"
+      },
+      {
+        "service": "STATE-MACHINE",
+        "platformPath": "us-east-1",
+        "processedAt": "2025-10-26T22:34:57.862929441Z"
+      }
+    ],
+    "stateMachineId": "d62465f8-d3e8-4bb7-b5c5-7b3a6865d9dd",
+    "stateMachineName": "category-food-state-machine",
+    "stateMachineOwner": "food"
+  },
+  "verificationCodes": [
+    {
+      "source": "order-v4-enrichment-component",
+      "name": "PICKUP_CODE",
+      "value": "1243"
+    },
+    {
+      "source": "account-delivery-code",
+      "name": "DELIVERY_CODE",
+      "value": "3710"
+    }
+  ]
+}

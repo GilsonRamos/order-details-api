@@ -1,0 +1,21 @@
+apiVersion: ifood/v2.1
+kind: Repository
+spec:
+  contents:
+    - name: order-details-explorer-api
+      description: order details explorer BFF-style API
+      ownerLayerSlug: order-platform
+      impactLevel: 3
+      type: service
+      subType:
+        - api
+      deployment:
+        type: k8s_helm
+      requiredForDr: false
+      network:
+        visibility: internal
+      certifications:
+        - name: IRC-MTDT
+          version: v2.6.0
+        - name: IRC-LOG
+          version: v1.2.0

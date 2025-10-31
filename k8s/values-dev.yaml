@@ -1,0 +1,115 @@
+---
+tribe: platform
+squad: order
+impactLevel: 3
+appDescription: Order details
+costCenter: order
+maintainers:
+  - augusto.andraus
+
+serviceAccount:
+  create: true
+
+#iam:
+#  role: k8s-order-v4-toolbox-order-details-explorer-api
+#  version: v2
+
+container:
+  port: 9090
+  metrics:
+    port: 9091
+  healthCheck:
+    port: 9091
+    initialDelaySeconds: 30
+    livenessProbe:
+      path: /health/liveness
+    readinessProbe:
+      path: /health/readiness
+  resources:
+    requests:
+      cpu: 200m
+      memory: "500Mi"
+    limits:
+      cpu: 600m
+      memory: "800Mi"
+
+workload:
+  mesh:
+    enabled: true
+    http:
+      retries:
+        attempts: 2
+        retryOn:
+          - refused-stream
+          - unavailable
+          - 502
+          - 503
+          - 504
+      entity:
+        user:
+          rps: 5
+
+security:
+  rules:
+    users:
+      - roles:
+          - local-comm
+          - oms
+          - order-platform
+          - lc-oms
+          - lc-ops
+          - oms-ord-int
+          - food-del
+          - mer-int
+        methods:
+          - GET
+        paths:
+          - '/orders*'
+
+serviceMonitor:
+  enabled: false
+
+hpa:
+  minReplicas: 1
+  maxReplicas: 1
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        targetAverageUtilization: 80
+
+logType: json
+
+toggle:
+  enabled: false
+  version: v2
+
+env:
+  enabled: true
+  data:
+    SERVICE_NAME: "order-details-explorer-api"
+    LOGGING_CONFIG: "classpath:log4j2.xml"
+
+vault:
+  enabled: false
+  version: v2
+
+prometheusRule:
+  enabled: false
+
+ingress:
+  aws: true
+  awsAuthentication:
+    enabled: false
+    acceptRequestsWithoutToken: true
+    findTokenInHeaderNames:
+      - "x-requester-token"
+    validateTokenExpDate: true
+    claimsToHeaders:
+      sub: "x-ifood-requester-service"
+      squad: "x-ifood-requester-squad"
+  intraAuthentication:
+    enabled: false
+
+requesterToken:
+  enabled: true

@@ -1,0 +1,529 @@
+[
+  {
+    "id": "0de092e4-7d54-4cce-ad62-501e4eab7d04",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "FINANCIAL_BILLED_ORDER_ENTRY",
+    "source": "payout-event-processor",
+    "createdAt": "2025-10-27T00:57:14.743956198Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-27T00:57:14.856067053Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-27T00:57:14.938604906Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "entries": [
+        {
+          "triggerEventName": "ORDER_CONCLUDED",
+          "financialEntryName": "PAYMENT_TRANSACTION_FEE",
+          "amount": -0.86,
+          "feePercentage": "3.2",
+          "feeBaseValue": "26.9",
+          "expectedPaymentDate": "2025-11-19",
+          "billedDate": "2025-10-26T22:57:00.800814Z",
+          "hasTransferImpact": true,
+          "period": {
+            "beginDate": "2025-10-20",
+            "endDate": "2025-10-26"
+          },
+          "description": "PAYMENT_TRANSACTION_FEE",
+          "liability": "INTERNAL",
+          "paymentLiability": "ONLINE"
+        },
+        {
+          "triggerEventName": "ORDER_CONCLUDED",
+          "financialEntryName": "ORDER_PAYMENT",
+          "amount": 27.89,
+          "feeBaseValue": "27.89",
+          "expectedPaymentDate": "2025-11-19",
+          "billedDate": "2025-10-26T22:57:00.800814Z",
+          "hasTransferImpact": true,
+          "period": {
+            "beginDate": "2025-10-20",
+            "endDate": "2025-10-26"
+          },
+          "description": "IN_APP_PAYMENT_CREDIT",
+          "liability": "INTERNAL",
+          "paymentLiability": "ONLINE"
+        },
+        {
+          "triggerEventName": "ORDER_CONCLUDED",
+          "financialEntryName": "SERVICE_FEE",
+          "amount": -0.99,
+          "feeBaseValue": "-0.99",
+          "expectedPaymentDate": "2025-11-19",
+          "billedDate": "2025-10-26T22:57:00.800814Z",
+          "hasTransferImpact": true,
+          "period": {
+            "beginDate": "2025-10-20",
+            "endDate": "2025-10-26"
+          },
+          "description": "SERVICE_FEE_IFOOD",
+          "liability": "INTERNAL",
+          "paymentLiability": "ONLINE"
+        },
+        {
+          "triggerEventName": "ORDER_CONCLUDED",
+          "financialEntryName": "ORDER_COMMISSION",
+          "amount": -3.23,
+          "feePercentage": "12",
+          "feeBaseValue": "26.9",
+          "expectedPaymentDate": "2025-11-19",
+          "billedDate": "2025-10-26T22:57:00.800814Z",
+          "hasTransferImpact": true,
+          "period": {
+            "beginDate": "2025-10-20",
+            "endDate": "2025-10-26"
+          },
+          "description": "PARTIAL_AREA_MARKETPLACE_COMMISSION",
+          "liability": "INTERNAL",
+          "paymentLiability": "ONLINE"
+        }
+      ]
+    }
+  },
+  {
+    "id": "57e6a28d-d98c-42a9-ac62-3233c6d7524a",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "DELIVERY_REQUEST_COMPLETED",
+    "source": "delivery-request-manager",
+    "createdAt": "2025-10-26T22:52:09.302426207Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:52:09.371970797Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:52:09.421177700Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "deliveryRequest": {
+        "deliveryRequestId": "f584d229-4cec-3413-b55c-de5e1f5304b4",
+        "deliveryOperation": {
+          "informationProvider": {
+            "name": "DELIVERY_OFFER"
+          },
+          "deliveryParameters": {
+            "logisticProvider": "MERCHANT",
+            "deliveryProduct": "SELF_DELIVERY_PARTIAL_AREA",
+            "code": "DEFAULT",
+            "schedulingType": "IMMEDIATE"
+          },
+          "times": {
+            "inSeconds": {
+              "preparation": 840,
+              "delivery": 3300
+            },
+            "windows": {
+              "preparation": {
+                "from": "2025-10-26T22:34:57.724702754Z",
+                "to": "2025-10-26T22:48:57.724702754Z"
+              },
+              "delivery": {
+                "from": "2025-10-26T23:29:57.724702754Z",
+                "to": "2025-10-26T23:39:57.724702754Z"
+              }
+            }
+          },
+          "prices": {
+            "grossValue": {
+              "value": 0,
+              "currency": "BRL"
+            },
+            "discount": {
+              "value": 0,
+              "currency": "BRL"
+            },
+            "netValue": {
+              "value": 0,
+              "currency": "BRL"
+            }
+          },
+          "distances": [
+            {
+              "type": "isohash",
+              "value": 1000,
+              "unit": "meters"
+            },
+            {
+              "type": "geodesic",
+              "value": 580,
+              "unit": "meters"
+            }
+          ]
+        },
+        "isDelayed": false,
+        "source": {
+          "trigger": "ORDER",
+          "triggerId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+          "requester": "CUSTOMER",
+          "requesterId": "a1ad5bb7-0070-4644-b187-0beb97deaee6",
+          "reason": "ORDER"
+        }
+      }
+    }
+  },
+  {
+    "id": "d849d25f-0b90-4257-b0dc-b345cdf6b681",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "CONCLUDED",
+    "source": "delivery-confirmation-3p",
+    "createdAt": "2025-10-26T22:52:09.052248535Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:52:09.078473163Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:52:09.107732749Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "ORDER_HANDSHAKE_CODE_SUCCESSFUL": true,
+      "DELIVERY_CONFIRMATION_VERSION": "V1"
+    }
+  },
+  {
+    "id": "bd1786bb-8f69-4e15-94b9-7493d0286f10",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "DELIVERY_DROP_CODE_VALIDATION_SUCCESS",
+    "source": "delivery-confirmation-3p",
+    "createdAt": "2025-10-26T22:52:09.037408254Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:52:09.086604400Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:52:09.135894668Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "HANDSHAKE_VALIDATION_TYPE": "CODE",
+      "HANDSHAKE_TYPE": "DELIVERY",
+      "HANDSHAKE_STATUS": "REQUIRED",
+      "DELIVERY_CONFIRMATION_VERSION": "V1"
+    }
+  },
+  {
+    "id": "2d558b56-2d3c-4009-8d1b-49fcb3c5944d",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "DELIVERY_REQUEST_IN_PROGRESS",
+    "source": "delivery-request-manager",
+    "createdAt": "2025-10-26T22:51:44.805665124Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:51:44.873563014Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:51:44.901162135Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "deliveryRequest": {
+        "deliveryRequestId": "f584d229-4cec-3413-b55c-de5e1f5304b4"
+      }
+    }
+  },
+  {
+    "id": "f4f14786-7bd5-40be-b0f2-58060a40626d",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "DISPATCHED",
+    "source": "connection-order-events-gateway-producer",
+    "createdAt": "2025-10-26T22:51:43.996Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:51:44.208727852Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:51:44.247295490Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "delivery_date": 1761521397724,
+      "minimumTtl": 1761550797724,
+      "additional_info": {
+        "ORIGIN": "ORDER_API",
+        "ownerName": "ifood",
+        "CLIENT_ID": "ifood:partner_app_integration",
+        "appName": "partner_app_integration"
+      },
+      "client_type": "c1d825c0-5b4b-4fda-86eb-ad2a853f3877"
+    }
+  },
+  {
+    "id": "c1d53ffc-f0bb-409d-9b21-c4324b0d52d3",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "DELIVERY_REQUEST_CREATED",
+    "source": "delivery-request-manager",
+    "createdAt": "2025-10-26T22:36:33.610654368Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:33.642364114Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:33.685393846Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "deliveryRequest": {
+        "deliveryRequestId": "f584d229-4cec-3413-b55c-de5e1f5304b4",
+        "deliveryOperation": {
+          "informationProvider": {
+            "name": "DELIVERY_OFFER"
+          },
+          "deliveryParameters": {
+            "logisticProvider": "MERCHANT",
+            "deliveryProduct": "SELF_DELIVERY_PARTIAL_AREA",
+            "code": "DEFAULT",
+            "schedulingType": "IMMEDIATE"
+          },
+          "times": {
+            "inSeconds": {
+              "preparation": 840,
+              "delivery": 3300
+            },
+            "windows": {
+              "preparation": {
+                "from": "2025-10-26T22:34:57.724702754Z",
+                "to": "2025-10-26T22:48:57.724702754Z"
+              },
+              "delivery": {
+                "from": "2025-10-26T23:29:57.724702754Z",
+                "to": "2025-10-26T23:39:57.724702754Z"
+              }
+            }
+          },
+          "prices": {
+            "grossValue": {
+              "value": 0,
+              "currency": "BRL"
+            },
+            "discount": {
+              "value": 0,
+              "currency": "BRL"
+            },
+            "netValue": {
+              "value": 0,
+              "currency": "BRL"
+            }
+          },
+          "distances": [
+            {
+              "type": "isohash",
+              "value": 1000,
+              "unit": "meters"
+            },
+            {
+              "type": "geodesic",
+              "value": 580,
+              "unit": "meters"
+            }
+          ]
+        },
+        "isDelayed": false,
+        "source": {
+          "trigger": "ORDER",
+          "triggerId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+          "requester": "CUSTOMER",
+          "requesterId": "a1ad5bb7-0070-4644-b187-0beb97deaee6",
+          "reason": "ORDER"
+        }
+      }
+    }
+  },
+  {
+    "id": "a635c52a-fab8-44c2-9486-2edefdc7918c",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "DELIVERY_DROP_CODE_REQUESTED",
+    "source": "delivery-confirmation-3p",
+    "createdAt": "2025-10-26T22:36:33.604644483Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:33.740611042Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:33.767847598Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "HANDSHAKE_VALIDATION_TYPE": "CODE",
+      "HANDSHAKE_TYPE": "DELIVERY",
+      "HANDSHAKE_STATUS": "REQUIRED",
+      "HANDSHAKE_CODE": "3710"
+    }
+  },
+  {
+    "id": "b2211f4a-3863-48fc-9368-848e01fff7c3",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "CONFIRMED",
+    "source": "connection-order-events-gateway-producer",
+    "createdAt": "2025-10-26T22:36:33.087Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:33.345537586Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:33.412352551Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "delivery_date": 1761521397724,
+      "minimumTtl": 1761550797724,
+      "additional_info": {
+        "ORIGIN": "ORDER_API",
+        "ownerName": "ifood",
+        "CLIENT_ID": "ifood:iconnect_v3_homologation",
+        "appName": "iconnect_v3_homologation"
+      },
+      "client_type": "c1d825c0-5b4b-4fda-86eb-ad2a853f3877"
+    }
+  },
+  {
+    "id": "a542ea30-4b75-4def-82a7-a49333bbb0c2",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "RECEIVED",
+    "source": "connection-order-events-gateway-producer",
+    "createdAt": "2025-10-26T22:36:22.475Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:22.654919550Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:22.682969650Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "delivery_date": 1761521397724,
+      "minimumTtl": 1761550797724,
+      "additional_info": {
+        "ORIGIN": "ORDER_API",
+        "CLIENT_ID": "ifood:iconnect_v3_homologation"
+      },
+      "client_type": "c1d825c0-5b4b-4fda-86eb-ad2a853f3877",
+      "DELIVERY_DATE": 1761521397724
+    }
+  },
+  {
+    "id": "2a08be49-6211-4555-ab9f-266305fa0db5",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "PAYMENT_APPROVED",
+    "source": "oms-payment-integrator",
+    "createdAt": "2025-10-26T22:36:20.152Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:20.392604175Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:36:20.452985057Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "invoiceId": "5b898f5d-9bfb-4e93-a0cb-0fdd5ef952e5"
+    }
+  },
+  {
+    "id": "17cf40f6-8843-42a8-8767-f1c7d947b9aa",
+    "orderId": "a983ef12-2890-4c5c-ab1a-6d11e08a4208",
+    "value": "PIX_CREATED",
+    "source": "oms-payment-integrator",
+    "createdAt": "2025-10-26T22:34:58.742Z",
+    "governance": {
+      "serviceStamps": [
+        {
+          "service": "order-router",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:34:58.989858249Z"
+        },
+        {
+          "service": "STATE-MACHINE",
+          "platformPath": "us-east-1",
+          "processedAt": "2025-10-26T22:34:59.077878778Z"
+        }
+      ]
+    },
+    "category": "FOOD",
+    "metadata": {
+      "qrCode": "00020101021226900014br.gov.bcb.pix2568pix.adyen.com/pixqrcodelocation/pixloc/v1/loc/tUb0nWQPRVGPep5Ak5BdpQ5204000053039865802BR5924IFOODCOM AGENCIA DE REST6009SAO PAULO62070503***63042984",
+      "customerId": "a1ad5bb7-0070-4644-b187-0beb97deaee6",
+      "expiresAt": "2025-10-26T22:41:57Z"
+    }
+  }
+]
